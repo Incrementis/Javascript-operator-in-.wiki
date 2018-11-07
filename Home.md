@@ -68,7 +68,7 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-operator-in-/blob/master/wiki_images/Figure1.gif)
 
-* Header "_Info_" contains the information about the formular "_(X + Y + Z) * = R_".
+* Header "_Info_" contains the information about the formular "_(X + Y + Z) * n = R_".
 
 * Header "_Task_" contains the calculated value and three radio buttons. One of the values "_X_", "_Y_" and "_Z_" was deleted and the task of the user is to find/guess which of these three values.
 

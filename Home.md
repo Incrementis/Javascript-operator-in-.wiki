@@ -73,7 +73,7 @@ The user interaction part could look like the content as seen below by starting 
 * Header "_Task_" contains the calculated value and three radio buttons. One of the values "_X_", "_Y_" and "_Z_" was deleted and the task of the user is to find/guess which of these three values.
 
 ### Solutions
-The table contains the calculated result with the specific value n and a deleted value "_X_", "_Y_" or "_Z_".
+The table contains the calculated result with the specific value _n_ and a deleted value "_X_", "_Y_" or "_Z_".
 
 |Deleted Value|Value of n|Calculated Result|
 |-------------|----------|-----------------|
